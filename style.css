@@ -19,6 +19,8 @@ body {
     background-image: linear-gradient(to bottom, #1a1a2e, #16213e, #0f3460);
     border: 4px solid #555;
     box-shadow: 0 0 20px rgba(0,0,0,0.5);
+    max-width: 100vw;
+    max-height: 100vh;
 }
 
 #ui {
@@ -51,7 +53,7 @@ body {
     background-color: #ff0000;
 }
 
-#game-over {
+#game-over, #start-screen {
     position: absolute;
     top: 50%;
     left: 50%;
@@ -64,11 +66,23 @@ body {
     z-index: 10;
 }
 
-.hidden {
-    display: none;
+#start-screen {
+    width: 60%;
 }
 
-#restart-button {
+.controls-guide {
+    margin: 20px 0;
+    font-size: 0.9rem;
+    color: #aaa;
+    border-top: 1px solid #444;
+    padding-top: 10px;
+}
+
+.hidden {
+    display: none !important;
+}
+
+#restart-button, #start-button {
     background-color: #007bff;
     color: white;
     border: none;

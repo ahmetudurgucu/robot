@@ -290,7 +290,16 @@ function animate() {
     }
 }
 
-animate();
+let gameStarted = false;
+
+function startGame() {
+    gameStarted = true;
+    document.querySelector('#start-screen').classList.add('hidden');
+    document.querySelector('#ui').classList.remove('hidden');
+    animate();
+}
+
+document.querySelector('#start-button').addEventListener('click', startGame);
 
 window.addEventListener('keydown', (event) => {
     if (gameOver) return;
