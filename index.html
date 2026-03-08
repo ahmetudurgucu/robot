@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Optimus Prime vs Decepticons - Savaş Oyunu</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="game-container">
+        <canvas id="gameCanvas"></canvas>
+        <div id="start-screen">
+            <h1>Optimus Prime vs Decepticons</h1>
+            <p>Decepticonları yenmek için savaş!</p>
+            <div class="controls-guide">
+                <p>Ok Tuşları: Hareket / Zıplama</p>
+                <p>Z: Yumruk | X: Kılıç | C: Kamyona Dönüş</p>
+            </div>
+            <button id="start-button">Oyunu Başlat</button>
+        </div>
+        <div id="ui" class="hidden">
+            <div id="player-health-bar" class="health-bar-container">
+                <div id="player-health" class="health-bar"></div>
+            </div>
+            <div id="enemy-health-bar" class="health-bar-container">
+                <div id="enemy-health" class="health-bar"></div>
+            </div>
+        </div>
+        <div id="game-over" class="hidden">
+            <h1 id="result-message">Oyun Bitti</h1>
+            <button id="restart-button">Tekrar Oyna</button>
+        </div>
+        <div id="controls-info">
+            Ok Tuşları: Hareket | Z: Yumruk | X: Kılıç | C: Kamyona Dönüş
+        </div>
+    </div>
+    <script src="game.js"></script>
+</body>
+</html>
